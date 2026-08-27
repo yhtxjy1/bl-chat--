@@ -1,0 +1,54 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# 配置文件（包含敏感信息）
+config/
+!config_default/
+*.key
+*.pem
+
+# 数据库和缓存
+*.db
+*.sqlite
+*.sqlite3
+data/
+cache/
+temp/
+.cache/
+
+# 日志
+logs/
+*.log
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# 构建产物
+dist/
+build/
